@@ -1,0 +1,8 @@
+{
+  "selected_model": "compromise_gru_1x192",
+  "relative_validation_tolerance": 0.02,
+  "model_max_parameters": 176878,
+  "architecture_file": "configs/compromise_gru_1x192.json",
+  "selection_policy": "<=2% validation-loss regret on each language, then minimum parameter count",
+  "notes": "Uses validation metrics only; never test for model choice. Two separate sets of weights for the same architecture."
+}

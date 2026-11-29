@@ -1,0 +1,7 @@
+OK ru/ours_gru_2x128: params=194,798, test_PPL=5.94, demo='Я отчасти; то распоряннул'
+OK ru/friend_gru_1x128: params=95,726, test_PPL=6.36, demo='Я простил; но видо репьял'
+OK ru/compromise_gru_1x192: params=176,878, test_PPL=6.03, demo='Я не отвечать на горось?»'
+OK en/ours_gru_2x128: params=187,657, test_PPL=4.75, demo='Alice heard and\nback to f'
+OK en/friend_gru_1x128: params=88,585, test_PPL=5.00, demo='Alice her one to be treac'
+OK en/compromise_gru_1x192: params=167,369, test_PPL=4.81, demo='Alice heard and\nlarge cam'
+All six checkpoints verified.

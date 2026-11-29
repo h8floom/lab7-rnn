@@ -1,0 +1,18 @@
+{
+  "cell": "gru",
+  "embedding_dim": 64,
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "dropout": 0.2,
+  "seq_len": 100,
+  "batch_size": 32,
+  "learning_rate": 0.002,
+  "epochs": 25,
+  "steps_per_epoch": 100,
+  "val_steps": 20,
+  "test_steps": 40,
+  "patience": 5,
+  "min_delta": 0.002,
+  "weight_decay": 0.0001,
+  "clip_grad": 1.0
+}

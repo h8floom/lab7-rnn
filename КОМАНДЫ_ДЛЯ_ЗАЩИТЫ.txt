@@ -1,0 +1,44 @@
+ЛР №7. Команды для показа преподавателю (PowerShell в VS Code)
+
+1. Один раз распаковать весь ZIP и открыть папку lab7_final через VS Code.
+2. Создать окружение и установить зависимости:
+   py -3.11 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install -r requirements.txt
+
+3. ГЛАВНАЯ КОМАНДА ДЛЯ ЗАЩИТЫ (готовые обученные веса уже внутри):
+   python demo.py
+
+4. Показать результаты всех 6 опытов и выбранный компромисс:
+   python compare_matrix.py
+   Открыть comparison/comparison.csv
+   Открыть comparison/compare_validation.png
+   Открыть comparison/learning_ru.png
+   Открыть comparison/learning_en.png
+
+5. Отдельно проверить генерацию текста русской компромиссной GRU:
+   python main.py generate --checkpoint runs/ru_compromise_gru_1x192/best_model.pt --prompt "Я " --length 500 --temperature 0.75
+
+6. Отдельно проверить генерацию английского текста:
+   python main.py generate --checkpoint runs/en_compromise_gru_1x192/best_model.pt --prompt "Alice " --length 500 --temperature 0.75
+
+7. Открыть графики обучения:
+   runs/ru_compromise_gru_1x192/training_curve.png
+   runs/en_compromise_gru_1x192/training_curve.png
+
+8. Открыть отчёт:
+   ОТЧЁТ_ЛР7.docx
+
+9. Показать, что исходный код сети товарища сохранён без изменений:
+   original_friend/lab7_rnn.py
+   (У товарища TensorFlow/Keras GRU 1×128, обученных весов в присланном архиве не было.)
+
+10. Чтобы обучить все 6 моделей повторно с нуля (для защиты НЕ НУЖНО):
+    python run_matrix.py --force
+
+11. Проверка всех сохранённых весов и словарей:
+    python verify_project.py
+
+Важно: итоговая компромиссная архитектура — GRU 1×192 (Embedding 64, dropout 0.15).
+Для русского и английского использованы отдельно обученные веса и словари.
+Результаты: RU Test PPL=6.03, EN Test PPL=4.81.
